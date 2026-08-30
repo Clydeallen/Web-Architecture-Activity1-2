@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            Activity 1 Web Architecture & Semantic HTML5.
+        </title>
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+            #architecture article
+            {
+                border: 1px solid;
+                padding: 15px;
+                margin: 15px 0; 
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Web Architecture & Semantic HTML5.</h1>
+               <nav>
+                <a href="#architecture">Architecture</a>
+                <a href="multimedia">Multimedia</a>
+                <a href="#form-section">Form</a>
+               </nav>
+        </header>
+        <main>
+            <section id="architecture">
+                <h2 >Web Architecture</h2>
+                <article>
+                    <h3>Client-Server Model</h3>
+                    <p>The Client Server Model is a system where a client such as a web browser. sends request to a server. The server processes the request and sends a response back to the client.</p>
+                </article>
+                <article>
+                    DNS (Domain Name System) translate domain names into IP Addresses.
+                </article>
+                <article>
+                    <h3>HTTP vs HTTPS</h3>
+                    <p>
+                        HTTP is a protocol used to transfer databetween a web browser and a server.
+                    </p>
+                 </article>
+                </section >
+
+            <section id="multimedia">
+                <h2>Multimedia</h2>
+                <h3>Audio</h3>
+                <audio controls>
+                    <source src="audio.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+
+                </audio>
+
+                <h3>Video</h3>
+                <video controls width="500">
+                  <source src="video.mp4"> 
+                  Your browser does not support the video element.
+                </video>
+                 </section>
+
+                 <section id="form-section">
+                    <h2>Protocol Selection Form</h2>
+                    <form>
+                        <label for="fullname">Full Name</label>
+                        <input type id="text"
+                        id="fullname"
+                        name="fullname"
+                        required>
+                        <br><br>
+                        <label for="email">Email</label>
+                        <input type="email"
+                        id="email"
+                        name="email"
+                        required>
+                        <br><br>
+                        <label for="protocol">Protocol</label>
+                        <select id="protocol"
+                        name="protocol" required>
+                            <option value="http"> HTTPS</option>
+                    </select>
+                    <br><br>
+                    <button type="submit">Submit</button>
+                    </form>
+                    
+
+                 </section>
+            
+        </main>
+    </body>
